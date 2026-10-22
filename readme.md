@@ -2,11 +2,11 @@
 
 **🛡️ Security Research Engineer 🛡️ PenTester 🛡️ Certified Ethical Hacker (CEH)**  
 
-- @Linkedin: ``https://www.linkedin.com/in/harshitaa-ashish-85767621a/``
-- @Website: ``https://imharshitaa.github.io/root0zaki/``
+- @Linkedin: ``https://www.linkedin.com/in/harshitaaashish/``
+- @Website: ``https://imharshitaa.github.io/harshitaaashish/``
 - @Medium: ``https://medium.com/@imharshitaa``
 - @Credly: ``https://www.credly.com/users/harshitaa-ashish/badges#credly``
-- @Bugcrowd: ``https://bugcrowd.com/h/root0zaki``
+- @Bugcrowd: ..tbd
 
 ## Featured Projects  
 
