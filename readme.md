@@ -12,7 +12,7 @@
 | Project | Domain | Repository | 
 | --- | --- | --- |
 | Toolkit | Security product tools | https://github.com/imharshitaa/toolkit |
-| Bugpilot | Offensive Security & Automated Pentesting | https://github.com/imharshitaa/bugpilot |
+| Bugpilot | Offensive Security, Pentesting + Red teaming | https://github.com/imharshitaa/bugpilot |
 | AI attack surface | AI Security Intelligence | https://github.com/imharshitaa/ai-attack-surface |
 | Devseckit | DevSecOps workflows platform | https://github.com/imharshitaa/devseckit |
 | IntelRadar | Geopolitical Intelligence & OSINT | https://github.com/imharshitaa/IntelRadar |
