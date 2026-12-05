@@ -16,6 +16,7 @@
 | AI attack surface | AI Security Intelligence | https://github.com/imharshitaa/ai-attack-surface |
 | Devseckit | DevSecOps workflows platform | https://github.com/imharshitaa/devseckit |
 | IntelRadar | Geopolitical Intelligence & OSINT | https://github.com/imharshitaa/IntelRadar |
+| pixtar-projects | A
 
 ---
 
@@ -61,18 +62,9 @@
 
 ---
 
-## GitHub Statistics
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=imharshitaa&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/imharshitaa)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/imharshitaa/imharshitaa/main/profile-summary-card-output/solarized/0-profile-details.svg" alt="GitHub Profile Details" width="100%" />
-</p>
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=imharshitaa&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/imharshitaa/imharshitaa/main/profile-summary-card-output/solarized/1-repos-per-language.svg" alt="Top Languages by Repository" width="49%" />
-  <img src="https://raw.githubusercontent.com/imharshitaa/imharshitaa/main/profile-summary-card-output/solarized/2-most-commit-language.svg" alt="Top Languages by Commit" width="49%" />
-</p>
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=imharshitaa&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/imharshitaa)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/imharshitaa/imharshitaa/main/profile-summary-card-output/solarized/3-stats.svg" alt="GitHub Statistics" width="49%" />
-  <img src="https://raw.githubusercontent.com/imharshitaa/imharshitaa/main/profile-summary-card-output/solarized/4-productive-time.svg" alt="Productive Time" width="49%" />
-</p>
