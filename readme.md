@@ -62,9 +62,4 @@
 
 ---
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=imharshitaa&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/imharshitaa)
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=imharshitaa&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=imharshitaa&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/imharshitaa)
-
+[https://github-readme-stats.vercel.app/api?username=imharshitaa&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=imharshitaa&show_icons=true&theme=tokyonight&hide_border=true)
