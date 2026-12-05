@@ -1,6 +1,6 @@
 ### Hi, I’m Harshitaa :)  I like to hunt for bugs & build code to secure applications.
 
-**Certified Ethical Hacker (CEH) | Security AI Engineer | Enterprise Product Engineering | Research and Development**
+**Certified Ethical Hacker (CEH) | Security AI Engineer | Product Engineering | Research and Development**
 
 - @Linkedin: `https://www.linkedin.com/in/harshitaaashish/`
 - @Website: `https://imharshitaa.github.io/harshitaaashish/`
