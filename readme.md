@@ -1,6 +1,6 @@
 ### Hi, I’m Harshitaa :)  I like to hunt for bugs & build code to secure applications.
 
-**🛡️ Security Research Engineer 🛡️ PenTester 🛡️ Certified Ethical Hacker (CEH)**  
+**Certified Ethical Hacker (CEH) | Security AI Engineer | Enterprise Product Engineering | Research and Development**
 
 - @Linkedin: `https://www.linkedin.com/in/harshitaaashish/`
 - @Website: `https://imharshitaa.github.io/harshitaaashish/`
@@ -16,7 +16,7 @@
 | AI attack surface | AI Security Intelligence | https://github.com/imharshitaa/ai-attack-surface |
 | Devseckit | DevSecOps workflows platform | https://github.com/imharshitaa/devseckit |
 | IntelRadar | Geopolitical Intelligence & OSINT | https://github.com/imharshitaa/IntelRadar |
-| pixtar-projects | A
+| pixtar-projects | Art, science and animation | https://github.com/imharshitaa/pixtar-projects |
 
 ---
 
@@ -52,14 +52,4 @@
 ![Exploit Development](https://img.shields.io/badge/Exploit_Development-8B0000?style=for-the-badge)
 ![Threat Modeling](https://img.shields.io/badge/Threat_Modeling-8A2BE2?style=for-the-badge)
 
-## What I do
 
-- Application, API & Web Product Security
-- Secure Code Development (Offensive & Defensive)
-- Threat Intelligence & Research
-- DevSecOps & Secure Automation workflows
-- Open Source tools & Vulnerability analysis
-
----
-
-[https://github-readme-stats.vercel.app/api?username=imharshitaa&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=imharshitaa&show_icons=true&theme=tokyonight&hide_border=true)
